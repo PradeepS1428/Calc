@@ -31,10 +31,12 @@ hme.html
 <html>
 <head>
     <title>Calculator</title>
+    
     <script src="hme.js"></script>
     <link href="hme.css" rel="stylesheet">
 </head>
 <body>
+    <h1>PRADEEP S 26015813</h1> 
     <div class="calculator">
         <input type="text" id="t1" disabled>
         <br><br>
@@ -68,6 +70,7 @@ body
     margin: 0;
     height: 100vh;
     display: flex;
+    flex-direction: column
     justify-content: center;
     align-items: center;
     background-color: rgb(0, 255, 255);;
@@ -129,9 +132,7 @@ function result()
 ```
 
 ## OUTPUT:
-
-![alt text](<pradeep/masapp/static/Screenshot 2026-12-02 210405.png>)
-![alt text](<pradeep/masapp/static/Screenshot 2026-12-02 210414.png>)
-
+![alt text](<pradeep/masapp/static/Screenshot 2026-12-04 145454.png>)
+![alt text](<pradeep/masapp/static/Screenshot 2026-12-04 145505.png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
